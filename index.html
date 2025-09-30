@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Top 20 Filmes - A Locadora Pessoal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header id="header">
+        <div class="logo">
+            <h1>A Locadora do Top 20</h1>
+        </div>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Saiba Mais</a></li>
+                <li><a href="#contact">Contato</a></li>
+                <li><a href="#share">Compartilhar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div id="main-container">
+        <aside id="sidebar">
+            <h2>Lista de Filmes</h2>
+            <nav class="movie-list-nav">
+                <ol>
+                    <li><a href="#filme1">1. O Poderoso Chefão</a></li>
+                    <li><a href="#filme2">2. Um Sonho de Liberdade</a></li>
+                    <li><a href="#filme3">3. O Senhor dos Anéis: A Sociedade do Anel</a></li>
+                    <li><a href="#filme4">4. Matrix</a></li>
+                    <li><a href="#filme5">5. Vingadores: Ultimato</a></li>
+                    <li><a href="#filme6">6. Titanic</a></li>
+                    <li><a href="#filme7">7. A Lista de Schindler</a></li>
+                    <li><a href="#filme8">8. A Origem</a></li>
+                    <li><a href="#filme9">9. Star Wars: O Império Contra-Ataca</a></li>
+                    <li><a href="#filme10">10. Gladiador</a></li>
+                    <li><a href="#filme11">11. Clube da Luta</a></li>
+                    <li><a href="#filme12">12. O Rei Leão</a></li>
+                    <li><a href="#filme13">13. A Espera de um Milagre</a></li>
+                    <li><a href="#filme14">14. Forrest Gump</a></li>
+                    <li><a href="#filme15">15. O Silêncio dos Inocentes</a></li>
+                    <li><a href="#filme16">16. 12 Anos de Escravidão</a></li>
+                    <li><a href="#filme17">17. O Grande Lebowski</a></li>
+                    <li><a href="#filme18">18. O Exterminador do Futuro 2</a></li>
+                    <li><a href="#filme19">19. Pulp Fiction</a></li>
+                    <li><a href="#filme20">20. Os Suspeitos</a></li>
+                </ol>
+            </nav>
+        </aside>
+
+        <main id="main-content">
+            <h2>O Meu Ranking Pessoal: A Locadora de Filmes Favoritos</h2>
+            <p>Role para ver os 20 filmes e clique nas opções "Emprestar" ou "Vender" para simular a transação.</p>
+
+            <!-- Lista de Filmes (1 a 20) -->
+            <section class="movie-ranking" id="filme1">
+                <div class="ranking-header">
+                    <h3>#1: O Poderoso Chefão (1972)</h3>
+                    <span class="rank-number">1º Lugar</span>
+                </div>
+                <p>Um dos maiores filmes de todos os tempos, dirigido por Francis Ford Coppola, que conta a história da
+                    família mafiosa Corleone, abordando poder, lealdade e a busca pelo controle.</p>
+                <img src="img/chefao.png" alt="Poster do Filme O Poderoso Chefão" class="movie-poster">
+                <div class="locadora-actions">
+                    <button class="action-btn emprestar-btn" onclick="simularLocacao('filme1', 'Emprestar')">Emprestar
+                        (R$ 12,00)</button>
+                    <button class="action-btn vender-btn" onclick="simularLocacao('filme1', 'Vender')">Vender (R$
+                        30,00)</button>
+                    <p class="status-locacao" id="status-filme1">Disponível para locação.</p>
+                </div>
+            </section>
+
+            <section class="movie-ranking" id="filme2">
+                <div class="ranking-header">
+                    <h3>#2: Um Sonho de Liberdade (1994)</h3>
+                    <span class="rank-number">2º Lugar</span>
+                </div>
+                <p>Baseado na obra de Stephen King, este drama emocionante segue a amizade de dois prisioneiros ao longo
+                    de décadas, enquanto lutam pela liberdade e esperança.</p>
+                <img src="img/sonho.png" alt="Poster do Filme Um Sonho de Liberdade" class="movie-poster">
+                <div class="locadora-actions">
+                    <button class="action-btn emprestar-btn" onclick="simularLocacao('filme2', 'Emprestar')">Emprestar
+                        (R$ 12,00)</button>
+                    <button class="action-btn vender-btn" onclick="simularLocacao('filme2', 'Vender')">Vender (R$
+                        30,00)</button>
+                    <p class="status-locacao" id="status-filme2">Disponível para locação.</p>
+                </div>
+            </section>
+
+            <section class="movie-ranking" id="filme3">
+                <div class="ranking-header">
+                    <h3>#3: O Senhor dos Anéis: A Sociedade do Anel (2001)</h3>
+                    <span class="rank-number">3º Lugar</span>
+                </div>
+                <p>Adaptado da obra de J.R.R. Tolkien, este épico da fantasia segue a jornada de um pequeno hobbit,
+                    Frodo Baggins, enquanto ele luta para destruir um anel poderoso e evitar que ele caia nas mãos do
+                    mal.</p>
+                <img src="img/senhor.png" alt="Poster do Filme O Senhor dos Anéis" class="movie-poster">
+                <div class="locadora-actions">
+                    <button class="action-btn emprestar-btn" onclick="simularLocacao('filme3', 'Emprestar')">Emprestar
+                        (R$ 12,00)</button>
+                    <button class="action-btn vender-btn" onclick="simularLocacao('filme3', 'Vender')">Vender (R$
+                        30,00)</button>
+                    <p class="status-locacao" id="status-filme3">Disponível para locação.</p>
+                </div>
+            </section>
+
+            <section class="movie-ranking" id="filme4">
+                <div class="ranking-header">
+                    <h3>#4: Matrix (1999)</h3>
+                    <span class="rank-number">4º Lugar</span>
+                </div>
+                <p>Um clássico da ficção científica que explora a realidade virtual, inteligência artificial e a luta
+                    pela liberdade em um mundo distópico controlado por máquinas.</p>
+                <img src="img/matrix.png" alt="Poster do Filme Matrix" class="movie-poster">
+                <div class="locadora-actions">
+                    <button class="action-btn emprestar-btn" onclick="simularLocacao('filme4', 'Emprestar')">Emprestar
+                        (R$12,00)</button>
+                    <button class="action-btn vender-btn" onclick="simularLocacao('filme4', 'Vender')">Vender (R$
+                        30,00)</button>
+                    <p class="status-locacao" id="status-filme4">Disponível para locação.</p>
+                </div>
+            </section>
+
+            <section class="movie-ranking" id="filme5">
+                <div class="ranking-header">
+                    <h3>#5: Vingadores: Ultimato (2019)</h3>
+                    <span class="rank-number">5º Lugar</span>
+                </div>
+                <p>A batalha épica final contra Thanos reúne todos os heróis do Universo Cinematográfico Marvel em uma
+                    luta desesperada para salvar o universo. O último ato de uma saga que durou mais de uma década.</p>
+                <img src="img/vingadores.png" alt="Poster do Filme Vingadores: Ultimato" class="movie-poster">
+                <div class="locadora-actions">
+                    <button class="action-btn emprestar-btn" onclick="simularLocacao('filme5', 'Emprestar')">Emprestar
+                        (R$12,00)</button>
+                    <button class="action-btn vender-btn" onclick="simularLocacao('filme5', 'Vender')">Vender (R$
+                        30,00)</button>
+                    <p class="status-locacao" id="status-filme5">Disponível para locação.</p>
+                </div>
+            </section>
+
+            <section class="movie-ranking" id="filme6">
+                <div class="ranking-header">
+                    <h3>#6: Titanic (1997)</h3>
+                    <span class="rank-number">6º Lugar</span>
+                </div>
+                <p>Este épico romântico, ambientado no fatídico naufrágio do RMS Titanic, segue a história de Jack e
+                    Rose, dois amantes de classes sociais diferentes, enquanto o navio afunda nas águas geladas do
+                    Atlântico.</p>
+                <img src="img/titanic.png" alt="Poster do Filme Titanic" class="movie-poster">
+                <div class="locadora-actions">
+                    <button class="action-btn emprestar-btn" onclick="simularLocacao('filme6', 'Emprestar')">Emprestar
+                        (R$ 12,00)</button>
+                    <button class="action-btn vender-btn" onclick="simularLocacao('filme6', 'Vender')">Vender (R$
+                        30,00)</button>
+                    <p class="status-locacao" id="status-filme6">Disponível para locação.</p>
+                </div>
+            </section>
+
+            <section class="movie-ranking" id="filme7">
+                <div class="ranking-header">
+                    <h3>#7: A Lista de Schindler (1993)</h3>
+                    <span class="rank-number">7º Lugar</span>
+                </div>
+                <p>Baseado em eventos reais, este poderoso drama de Steven Spielberg narra a história de Oskar
+                    Schindler, um empresário alemão que salva mais de mil judeus durante o Holocausto.</p>
+                <img src="img/lista.png" alt="Poster do Filme A Lista de Schindler" class="movie-poster">
+                <div class="locadora-actions">
+                    <button class="action-btn emprestar-btn" onclick="simularLocacao('filme7', 'Emprestar')">Emprestar
+                        (R$ 12,00)</button>
+                    <button class="action-btn vender-btn" onclick="simularLocacao('filme7', 'Vender')">Vender (R$
+                        30,00)</button>
+                    <p class="status-locacao" id="status-filme7">Disponível para locação.</p>
+                </div>
+            </section>
+
+            <section class="movie-ranking" id="filme8">
+                <div class="ranking-header">
+                    <h3>#8: A Origem (2010)</h3>
+                    <span class="rank-number">8º Lugar</span>
+                </div>
+                <p>Dirigido por Christopher Nolan, este thriller de ficção científica mergulha no mundo dos sonhos, onde
+                    um especialista em roubo de ideias é contratado para implantar uma nova ideia na mente de um
+                    executivo.</p>
+                <img src="img/origem.png" alt="Poster do Filme A Origem" class="movie-poster">
+                <div class="locadora-actions">
+                    <button class="action-btn emprestar-btn" onclick="simularLocacao('filme8', 'Emprestar')">Emprestar
+                        (R$ 12,00)</button>
+                    <button class="action-btn vender-btn" onclick="simularLocacao('filme8', 'Vender')">Vender (R$
+                        30,00)</button>
+                    <p class="status-locacao" id="status-filme8">Disponível para locação.</ <section
+                            class="movie-ranking" id="filme9">
+                    <div class="ranking-header">
+                        <h3>#9: Star Wars: O Império Contra-Ataca (1980)</h3>
+                        <span class="rank-number">9º Lugar</span>
+                    </div>
+                    <p>Considerado por muitos o melhor filme da saga Star Wars, "O Império Contra-Ataca" mistura ação e
+                        emoção, expandindo o universo criado por George Lucas.</p>
+                    <img src="img/star.png" alt="Poster do Filme Star Wars: O Império Contra-Ataca"
+                        class="movie-poster">
+                    <div class="locadora-actions">
+                        <button class="action-btn emprestar-btn"
+                            onclick="simularLocacao('filme9', 'Emprestar')">Emprestar (R$ 5,00)</button>
+                        <button class="action-btn vender-btn" onclick="simularLocacao('filme9', 'Vender')">Vender (R$
+                            30,00)</button>
+                        <p class="status-locacao" id="status-filme9">Disponível para locação.</p>
+                    </div>
+            </section>
+
+            <section class="movie-ranking" id="filme10">
+                <div class="ranking-header">
+                    <h3>#10: Gladiador (2000)</h3>
+                    <span class="rank-number">10º Lugar</span>
+                </div>
+                <p>Dirigido por Ridley Scott, "Gladiador" é um épico sobre vingança e redenção. Russell Crowe entrega
+                    uma performance memorável como Maximus.</p>
+                <img src="img/galdiador.png" alt="Poster do Filme Gladiador" class="movie-poster">
+                <div class="locadora-actions">
+                    <button class="action-btn emprestar-btn" onclick="simularLocacao('filme10', 'Emprestar')">Emprestar
+                        (R$ 12,00)</button>
+                    <button class="action-btn vender-btn" onclick="simularLocacao('filme10', 'Vender')">Vender (R$
+                        30,00)</button>
+                    <p class="status-locacao" id="status-filme10">Disponível para locação.</p>
+                </div>
+            </section>
+
+            <section class="movie-ranking" id="filme11">
+                <div class="ranking-header">
+                    <h3>#11: Clube da Luta (1999)</h3>
+                    <span class="rank-number">11º Lugar</span>
+                </div>
+                <p>Baseado no livro de Chuck Palahniuk, "Clube da Luta" é um filme provocador, que explora temas como a
+                    alienação e a busca por identidade na sociedade moderna.</p>
+                <img src="img/clube.png" alt="Poster do Filme Clube da Luta" class="movie-poster">
+                <div class="locadora-actions">
+                    <button class="action-btn emprestar-btn" onclick="simularLocacao('filme11', 'Emprestar')">Emprestar
+                        (R$12,00)</button>
+                    <button class="action-btn vender-btn" onclick="simularLocacao('filme11', 'Vender')">Vender (R$
+                        30,00)</button>
+                    <p class="status-locacao" id="status-filme11">Disponível para locação.</p>
+                </div>
+            </section>
+
+            <section class="movie-ranking" id="filme12">
+                <div class="ranking-header">
+                    <h3>#12: O Rei Leão (1994)</h3>
+                    <span class="rank-number">12º Lugar</span>
+                </div>
+                <p>Uma das animações mais amadas da Disney, "O Rei Leão" conta a história de Simba, um jovem leão que
+                    deve enfrentar seu destino como rei da savana africana.</p>
+                <img src="img/rei.png" alt="Poster do Filme O Rei Leão" class="movie-poster">
+                <div class="locadora-actions">
+                    <button class="action-btn emprestar-btn" onclick="simularLocacao('filme12', 'Emprestar')">Emprestar
+                        (R$ 12,00)</button>
+                    <button class="action-btn vender-btn" onclick="simularLocacao('filme12', 'Vender')">Vender (R$
+                        30,00)</button>
+                    <p class="status-locacao" id="status-filme12">Disponível para locação.</p>
+                </div>
+            </section>
+
+            <section class="movie-ranking" id="filme13">
+                <div class="ranking-header">
+                    <h3>#13: A Espera de Um Milagre (1999)</h3>
+                    <span class="rank-number">13º Lugar</span>
+                </div>
+                <p>Baseado no romance de Stephen King, "A Espera de um Milagre" é uma comovente história sobre a
+                    redenção e a amizade, ambientada em uma prisão.</p>
+                <img src="img/espera.png" alt="Poster do Filme A Espera de Um Milagre" class="movie-poster">
+                <div class="locadora-actions">
+                    <button class="action-btn emprestar-btn" onclick="simularLocacao('filme13', 'Emprestar')">Emprestar
+                        (R$ 12,00)</button>
+                    <button class="action-btn vender-btn" onclick="simularLocacao('filme13', 'Vender')">Vender (R$
+                        30,00)</button>
+                    <p class="status-locacao" id="status-filme13">Disponível para locação.</p>
+                </div>
+            </section>
+
+            <section class="movie-ranking" id="filme14">
+                <div class="ranking-header">
+                    <h3>#14: Forrest Gump: O Contador de Histórias (1994)</h3>
+                    <span class="rank-number">14º Lugar</span>
+                </div>
+                <p>Tom Hanks brilha no papel de Forrest Gump, um homem simples que vive grandes momentos da história dos
+                    Estados Unidos, tocando a vida de todos ao seu redor.</p>
+                <img src="img/forrest.png" alt="Poster do Filme Forrest Gump" class="movie-poster">
+                <div class="locadora-actions">
+                    <button class="action-btn emprestar-btn" onclick="simularLocacao('filme14', 'Emprestar')">Emprestar
+                        (R$ 12,00)</button>
+                    <button class="action-btn vender-btn" onclick="simularLocacao('filme14', 'Vender')">Vender (R$
+                        30,00)</button>
+                    <p class="status-locacao" id="status-filme14">Disponível para locação.</p>
+                </div>
+            </section>
+
+            <section class="movie-ranking" id="filme15">
+                <div class="ranking-header">
+                    <h3>#15: O Silêncio dos Inocentes (1991)</h3>
+                    <span class="rank-number">15º Lugar</span>
+                </div>
+                <p>Um dos filmes de suspense mais aclamados da história do cinema, "O Silêncio dos Inocentes" traz uma
+                    atuação inesquecível de Anthony Hopkins como Hannibal Lecter.</p>
+                <img src="img/silencio.png" alt="Poster do Filme O Silêncio dos Inocentes" class="movie-poster">
+                <div class="locadora-actions">
+                    <button class="action-btn emprestar-btn" onclick="simularLocacao('filme15', 'Emprestar')">Emprestar
+                        (R$ 12,00)</button>
+                    <button class="action-btn vender-btn" onclick="simularLocacao('filme15', 'Vender')">Vender (R$
+                        30,00)</button>
+                    <p class="status-locacao" id="status-filme15">Disponível para locação.</p>
+                </div>
+            </section>
+
+            <section class="movie-ranking" id="filme16">
+                <div class="ranking-header">
+                    <h3>#16: 12 Anos de Escravidão (2013)</h3>
+                    <span class="rank-number">16º Lugar</span>
+                </div>
+                <p>Este poderoso drama dirigido por Steve McQueen conta a história real de Solomon Northup, um homem
+                    livre sequestrado e vendido como escravo.</p>
+                <img src="img/escravidao.png" alt="Poster do Filme 12 Anos de Escravidão" class="movie-poster">
+                <div class="locadora-actions">
+                    <button class="action-btn emprestar-btn" onclick="simularLocacao('filme16', 'Emprestar')">Emprestar
+                        (R$ 12,00)</button>
+                    <button class="action-btn vender-btn" onclick="simularLocacao('filme16', 'Vender')">Vender (R$
+                        30,00)</button>
+                    <p class="status-locacao" id="status-filme16">Disponível para locação.</p>
+                </div>
+            </section>
+            <section class="movie-ranking" id="filme17">
+                <div class="ranking-header">
+                    <h3>#17: 12 O Grande Lebowski (2013)</h3>
+                    <span class="rank-number">17º Lugar</span>
+                </div>
+                <p></p>
+                <img src="img/grande.png" alt="Poster do Filme 12 Anos de Escravidão" class="movie-poster">
+                <div class="locadora-actions">
+                    <button class="action-btn emprestar-btn" onclick="simularLocacao('filme16', 'Emprestar')">Emprestar
+                        (R$ 12,00)</button>
+                    <button class="action-btn vender-btn" onclick="simularLocacao('filme16', 'Vender')">Vender (R$
+                        30,00)</button>
+                    <p class="status-locacao" id="status-filme16">Disponível para locação.</p>
+                </div>
+            </section>
+            <section class="movie-ranking" id="filme18">
+                <div class="ranking-header">
+                    <h3>#18: Pulp Fiction</h3>
+                    <span class="rank-number">18º Lugar</span>
+                </div>
+                <p>Este poderoso drama dirigido por Steve McQueen conta a história real de Solomon Northup, um homem
+                    livre sequestrado e vendido como escravo.</p>
+                <img src="img/pulp.png" alt="Poster do Filme 12 Anos de Escravidão" class="movie-poster">
+                <div class="locadora-actions">
+                    <button class="action-btn emprestar-btn" onclick="simularLocacao('filme16', 'Emprestar')">Emprestar
+                        (R$ 12,00)</button>
+                    <button class="action-btn vender-btn" onclick="simularLocacao('filme16', 'Vender')">Vender (R$
+                        30,00)</button>
+                    <p class="status-locacao" id="status-filme16">Disponível para locação.</p>
+                </div>
+            </section>
+            <section class="movie-ranking" id="filme19">
+                <div class="ranking-header">
+                    <h3>#19: O Exterminador Do Futuro</h3>
+                    <span class="rank-number">19º Lugar</span>
+                </div>
+                <p>Este poderoso drama dirigido por Steve McQueen conta a história real de Solomon Northup, um homem
+                    livre sequestrado e vendido como escravo.</p>
+                <img src="img/escravidao.png" alt="Poster do Filme 12 Anos de Escravidão" class="movie-poster">
+                <div class="locadora-actions">
+                    <button class="action-btn emprestar-btn" onclick="simularLocacao('filme16', 'Emprestar')">Emprestar
+                        (R$ 12,00)</button>
+                    <button class="action-btn vender-btn" onclick="simularLocacao('filme16', 'Vender')">Vender (R$
+                        30,00)</button>
+                    <p class="status-locacao" id="status-filme16">Disponível para locação.</p>
+                </div>
+            </section>
+            <section class="movie-ranking" id="filme16">
+                <div class="ranking-header">
+                    <h3>#20: Os Suspeitos</h3>
+                    <span class="rank-number">20º Lugar</span>
+                </div>
+                <p></p>
+                <img src="img/supeitos.png" alt="Poster do Filme 12 Anos de Escravidão" class="movie-poster">
+                <div class="locadora-actions">
+                    <button class="action-btn emprestar-btn" onclick="simularLocacao('filme16', 'Emprestar')">Emprestar
+                        (R$ 12,00)</button>
+                    <button class="action-btn vender-btn" onclick="simularLocacao('filme16', 'Vender')">Vender (R$
+                        30,00)</button>
+                    <p class="status-locacao" id="status-filme16">Disponível para locação.</p>
+                </div>
+            </section>
